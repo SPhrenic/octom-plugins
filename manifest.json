@@ -1,0 +1,9 @@
+{
+  "id": "octom-plugins",
+  "name": "Octom Plugins",
+  "version": "0.3.1",
+  "minAppVersion": "1.7.2",
+  "description": "Installs and updates your private plugins from your own server.",
+  "author": "Octom",
+  "isDesktopOnly": false
+}
